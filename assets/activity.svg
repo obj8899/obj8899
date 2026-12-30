@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img">
+<title>GitHub activity</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1=".3" x2="1" y2=".5"><stop stop-color="#081327"/><stop offset=".7" stop-color="#102040"/><stop offset="1" stop-color="#243050"/></linearGradient>
+ <linearGradient id="pl" x1=".1" y1="0" x2=".65" y2="1"><stop stop-color="#fff4d1"/><stop offset=".5" stop-color="#ffbd87"/><stop offset="1" stop-color="#a26e90"/></linearGradient>
+ <clipPath id="planet"><circle r="33"/></clipPath>
+ <linearGradient id="sunset"><stop stop-color="#081327"/><stop offset=".55" stop-color="#374978"/><stop offset="1" stop-color="#e28164"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .glow{animation:glow 3.8s ease-in-out infinite alternate}
+ @keyframes glow {to{opacity:.28}}
+ .drift{animation:drift 32s linear infinite;transform-origin:795px 50px}
+ @keyframes drift{to{transform:rotate(360deg)}}
+ .comet{animation:comet 12s ease-in-out infinite}
+ @keyframes comet{0%,70%{opacity:0;transform:translate(22px,-11px)}75%{opacity:1}83%,100%{opacity:0;transform:translate(-90px,45px)}}
+ .draw{stroke-dasharray:4 6;animation:draw 12s linear infinite}
+ @keyframes draw{to{stroke-dashoffset:-80}}
+}
+</style>
+<rect width="960" height="100" fill="url(#sky)"/>
+<g fill="#ffecd4" opacity=".66"><circle cx="662" cy="38" r="0.3"/><circle cx="895" cy="94" r="0.9"/><circle cx="885" cy="69" r="1.0"/><circle cx="725" cy="51" r="0.3"/><circle cx="604" cy="73" r="0.6"/><circle cx="628" cy="79" r="0.8"/><circle cx="418" cy="71" r="0.6"/><circle cx="643" cy="90" r="0.8"/><circle cx="765" cy="95" r="0.5"/><circle cx="772" cy="75" r="0.6"/><circle cx="511" cy="66" r="0.9"/><circle cx="882" cy="36" r="0.3"/><circle cx="739" cy="2" r="0.7"/><circle cx="943" cy="93" r="1.0"/><circle cx="948" cy="65" r="0.6"/><circle cx="729" cy="34" r="0.8"/><circle cx="436" cy="14" r="0.7"/><circle cx="939" cy="56" r="0.5"/><circle cx="566" cy="50" r="0.4"/><circle cx="748" cy="9" r="0.7"/><circle cx="888" cy="28" r="0.3"/><circle cx="613" cy="59" r="0.4"/><circle cx="874" cy="86" r="1.1"/><circle cx="541" cy="18" r="0.9"/><circle cx="441" cy="41" r="1.2"/><circle cx="934" cy="12" r="1.2"/><circle cx="541" cy="96" r="1.1"/><circle cx="650" cy="92" r="0.3"/><circle cx="635" cy="93" r="0.9"/><circle cx="444" cy="6" r="0.9"/><circle cx="918" cy="61" r="0.8"/><circle cx="872" cy="41" r="1.4"/><circle cx="939" cy="53" r="0.3"/><circle cx="649" cy="59" r="0.6"/><circle cx="425" cy="66" r="1.3"/><circle cx="464" cy="8" r="0.8"/><circle cx="674" cy="77" r="1.1"/><circle cx="914" cy="94" r="1.3"/><circle cx="559" cy="83" r="0.6"/><circle cx="952" cy="81" r="1.3"/><circle cx="521" cy="32" r="0.5"/><circle cx="730" cy="37" r="0.8"/><circle cx="724" cy="2" r="1.3"/><circle cx="672" cy="23" r="1.0"/><circle cx="787" cy="8" r="0.8"/><circle cx="722" cy="36" r="1.4"/><circle cx="871" cy="61" r="1.2"/><circle cx="446" cy="35" r="0.7"/><circle cx="533" cy="87" r="1.1"/><circle cx="751" cy="59" r="0.4"/><circle cx="655" cy="75" r="1.4"/><circle cx="522" cy="54" r="1.0"/><circle cx="469" cy="17" r="0.9"/><circle cx="853" cy="2" r="0.7"/><circle cx="742" cy="23" r="0.4"/><circle cx="821" cy="79" r="0.5"/><circle cx="485" cy="27" r="1.2"/><circle cx="705" cy="18" r="0.8"/><circle cx="530" cy="96" r="0.5"/><circle cx="600" cy="7" r="0.5"/><circle cx="722" cy="31" r="1.2"/><circle cx="868" cy="53" r="0.7"/><circle cx="904" cy="62" r="0.8"/><circle cx="418" cy="55" r="1.2"/><circle cx="503" cy="75" r="0.4"/><circle cx="744" cy="18" r="0.7"/><circle cx="595" cy="83" r="0.3"/><circle cx="640" cy="41" r="1.2"/><circle cx="495" cy="83" r="1.1"/><circle cx="733" cy="40" r="1.0"/><circle cx="789" cy="85" r="0.7"/><circle cx="922" cy="88" r="0.8"/><circle cx="883" cy="18" r="0.9"/><circle cx="616" cy="13" r="0.6"/><circle cx="876" cy="58" r="0.5"/><circle cx="670" cy="52" r="0.8"/><circle cx="911" cy="69" r="1.0"/><circle cx="696" cy="26" r="0.6"/><circle cx="819" cy="95" r="0.5"/><circle cx="516" cy="83" r="0.3"/><circle cx="443" cy="21" r="0.5"/><circle cx="821" cy="21" r="0.7"/><circle cx="924" cy="3" r="0.7"/><circle cx="774" cy="11" r="0.8"/><circle cx="605" cy="43" r="0.4"/><circle cx="574" cy="9" r="1.4"/><circle cx="734" cy="51" r="0.4"/><circle cx="613" cy="29" r="0.5"/><circle cx="659" cy="81" r="0.8"/><circle cx="863" cy="33" r="0.4"/><circle cx="566" cy="91" r="0.6"/><circle cx="745" cy="74" r="1.4"/><circle cx="432" cy="65" r="1.1"/><circle cx="499" cy="85" r="0.7"/><circle cx="632" cy="57" r="1.3"/></g>
+<path class="comet" d="m623 19-61 28 13-4Z" fill="#ffdaa9" opacity="0"/>
+<g fill="none" stroke="#b1bad8" stroke-width="1.2">
+ <circle cx="795" cy="50" r="36"/><circle cx="795" cy="50" r="57" stroke-dasharray="3 6"/>
+ <ellipse cx="795" cy="50" rx="109" ry="25" transform="rotate(-14 795 50)"/>
+ <ellipse cx="795" cy="50" rx="139" ry="19" transform="rotate(12 795 50)"/>
+ </g><circle cx="795" cy="50" r="16" fill="url(#pl)"/><g class="drift" fill="#ffdda6"><circle cx="831" cy="50" r="5"/><circle cx="738" cy="50" r="4"/></g>
+<text x="30" y="59" font-size="24" font-family="monospace" fill="#ffc388" letter-spacing="2">04</text>
+<path d="M91 28v44" stroke="#ecb886" stroke-width="1.4"/>
+<text x="118" y="65" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="47" fill="#fff2df">GitHub activity</text>
+</svg>

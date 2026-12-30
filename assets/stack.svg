@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="100" viewBox="0 0 960 100" role="img">
+<title>Tech stack</title>
+<defs>
+ <linearGradient id="sky" x1="0" y1=".3" x2="1" y2=".5"><stop stop-color="#081327"/><stop offset=".7" stop-color="#102040"/><stop offset="1" stop-color="#243050"/></linearGradient>
+ <linearGradient id="pl" x1=".1" y1="0" x2=".65" y2="1"><stop stop-color="#fff4d1"/><stop offset=".5" stop-color="#ffbd87"/><stop offset="1" stop-color="#a26e90"/></linearGradient>
+ <clipPath id="planet"><circle r="33"/></clipPath>
+ <linearGradient id="sunset"><stop stop-color="#081327"/><stop offset=".55" stop-color="#374978"/><stop offset="1" stop-color="#e28164"/></linearGradient>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .glow{animation:glow 3.8s ease-in-out infinite alternate}
+ @keyframes glow {to{opacity:.28}}
+ .drift{animation:drift 32s linear infinite;transform-origin:795px 50px}
+ @keyframes drift{to{transform:rotate(360deg)}}
+ .comet{animation:comet 12s ease-in-out infinite}
+ @keyframes comet{0%,70%{opacity:0;transform:translate(22px,-11px)}75%{opacity:1}83%,100%{opacity:0;transform:translate(-90px,45px)}}
+ .draw{stroke-dasharray:4 6;animation:draw 12s linear infinite}
+ @keyframes draw{to{stroke-dashoffset:-80}}
+}
+</style>
+<rect width="960" height="100" fill="url(#sky)"/>
+<g fill="#ffecd4" opacity=".66"><circle cx="413" cy="67" r="0.4"/><circle cx="705" cy="82" r="0.6"/><circle cx="611" cy="75" r="0.4"/><circle cx="694" cy="44" r="0.9"/><circle cx="594" cy="71" r="0.7"/><circle cx="662" cy="79" r="1.3"/><circle cx="619" cy="66" r="1.1"/><circle cx="891" cy="27" r="0.6"/><circle cx="457" cy="31" r="0.4"/><circle cx="673" cy="56" r="0.3"/><circle cx="782" cy="17" r="1.3"/><circle cx="789" cy="98" r="1.1"/><circle cx="426" cy="69" r="0.4"/><circle cx="633" cy="95" r="0.9"/><circle cx="749" cy="34" r="1.0"/><circle cx="512" cy="25" r="1.3"/><circle cx="852" cy="34" r="0.9"/><circle cx="567" cy="79" r="0.9"/><circle cx="801" cy="70" r="0.4"/><circle cx="898" cy="80" r="1.2"/><circle cx="573" cy="98" r="0.4"/><circle cx="746" cy="66" r="1.2"/><circle cx="811" cy="13" r="1.0"/><circle cx="414" cy="4" r="1.3"/><circle cx="511" cy="37" r="0.8"/><circle cx="419" cy="37" r="1.1"/><circle cx="767" cy="36" r="1.3"/><circle cx="909" cy="26" r="0.5"/><circle cx="495" cy="63" r="0.4"/><circle cx="818" cy="57" r="1.3"/><circle cx="552" cy="77" r="0.7"/><circle cx="828" cy="92" r="1.3"/><circle cx="706" cy="48" r="0.5"/><circle cx="465" cy="33" r="1.1"/><circle cx="418" cy="83" r="1.2"/><circle cx="899" cy="25" r="0.9"/><circle cx="481" cy="32" r="0.8"/><circle cx="646" cy="68" r="0.9"/><circle cx="414" cy="88" r="0.9"/><circle cx="661" cy="46" r="1.2"/><circle cx="594" cy="25" r="0.7"/><circle cx="546" cy="76" r="1.1"/><circle cx="957" cy="44" r="1.2"/><circle cx="661" cy="63" r="0.3"/><circle cx="524" cy="67" r="0.6"/><circle cx="801" cy="29" r="0.3"/><circle cx="902" cy="62" r="0.5"/><circle cx="702" cy="89" r="0.9"/><circle cx="462" cy="96" r="1.0"/><circle cx="776" cy="88" r="1.0"/><circle cx="792" cy="91" r="0.8"/><circle cx="636" cy="77" r="0.8"/><circle cx="931" cy="41" r="0.9"/><circle cx="836" cy="57" r="0.6"/><circle cx="926" cy="11" r="1.3"/><circle cx="956" cy="67" r="1.2"/><circle cx="634" cy="17" r="0.7"/><circle cx="743" cy="24" r="0.7"/><circle cx="922" cy="40" r="1.0"/><circle cx="651" cy="37" r="1.3"/><circle cx="510" cy="62" r="0.6"/><circle cx="511" cy="71" r="0.7"/><circle cx="588" cy="59" r="0.7"/><circle cx="654" cy="28" r="0.4"/><circle cx="467" cy="96" r="0.6"/><circle cx="583" cy="40" r="0.4"/><circle cx="741" cy="48" r="0.9"/><circle cx="853" cy="6" r="1.1"/><circle cx="427" cy="63" r="0.8"/><circle cx="771" cy="94" r="0.3"/><circle cx="851" cy="57" r="0.5"/><circle cx="462" cy="93" r="0.5"/><circle cx="936" cy="15" r="0.7"/><circle cx="827" cy="89" r="1.2"/><circle cx="491" cy="39" r="0.8"/><circle cx="934" cy="11" r="0.5"/><circle cx="550" cy="55" r="0.7"/><circle cx="951" cy="46" r="1.0"/><circle cx="475" cy="76" r="1.0"/><circle cx="836" cy="6" r="1.2"/><circle cx="631" cy="89" r="0.7"/><circle cx="707" cy="26" r="0.9"/><circle cx="584" cy="72" r="0.7"/><circle cx="651" cy="45" r="1.0"/><circle cx="850" cy="22" r="1.1"/><circle cx="905" cy="56" r="0.4"/><circle cx="777" cy="54" r="1.4"/><circle cx="735" cy="8" r="0.5"/><circle cx="726" cy="65" r="0.6"/><circle cx="449" cy="65" r="0.9"/><circle cx="420" cy="44" r="0.7"/><circle cx="466" cy="4" r="0.9"/><circle cx="694" cy="91" r="0.9"/><circle cx="468" cy="92" r="1.1"/><circle cx="563" cy="4" r="1.0"/></g>
+<path class="comet" d="m623 19-61 28 13-4Z" fill="#ffdaa9" opacity="0"/>
+<g transform="translate(795 50) rotate(-16)">
+ <ellipse rx="106" ry="13" stroke="#c7bce8" stroke-opacity=".6" fill="none"/>
+ <g clip-path="url(#planet)"><circle r="33" fill="url(#pl)"/><path d="M-44-21Q0-11 44-21M-44-12Q0-1 44-12M-44 15Q0 26 44 15M-44 22Q0 34 44 22" stroke="#fff3db" opacity=".5" stroke-width="3"/></g>
+ <path d="M-86 0a86 10 0 1 0 172 0" stroke="#ffc284" stroke-width="4" fill="none"/>
+ <path d="M-100 0a100 13 0 1 0 200 0" stroke="#ffdfb1" stroke-width="1.5" fill="none"/>
+ </g><circle cx="872" cy="47" r="4" fill="#ffdeab"/>
+<text x="30" y="59" font-size="24" font-family="monospace" fill="#ffc388" letter-spacing="2">01</text>
+<path d="M91 28v44" stroke="#ecb886" stroke-width="1.4"/>
+<text x="118" y="65" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="47" fill="#fff2df">Tech stack</text>
+</svg>
