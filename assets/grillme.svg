@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img">
+<title>Retrieving a function from a code graph</title>
+<defs>
+ <linearGradient id="dusk" x1="0.2" y1="0" x2="0.4" y2="1"><stop stop-color="#060f26"/><stop offset=".58" stop-color="#142953"/><stop offset=".88" stop-color="#513f62"/><stop offset="1" stop-color="#bb6858"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#ffb069"/><stop offset="1" stop-color="#fff1c3"/></linearGradient>
+ <path id="star" d="M0-6Q.6-.6 5 0Q.6.6 0 6Q-.6.6-5 0Q-.6-.6 0-6" fill="#ffdc9f"/>
+</defs>
+<style>
+ @media (prefers-reduced-motion:no-preference){
+ .orbit{transform-origin:80px 80px;animation:turn 56s linear infinite}
+ @keyframes turn{to{transform:rotate(360deg)}}
+ .edge{animation:flow 3s linear infinite}@keyframes flow{to{stroke-dashoffset:-49}}
+ }
+</style>
+<circle cx="80" cy="80" r="68" fill="url(#dusk)" stroke="#8796bc" stroke-width=".7"/>
+<g fill="#faefde"><circle cx="141.9" cy="80.1" r="0.8" opacity="0.3"/><circle cx="69.1" cy="21.3" r="0.4" opacity="0.9"/><circle cx="129.2" cy="62.1" r="0.7" opacity="0.5"/><circle cx="68.7" cy="136.9" r="0.5" opacity="0.7"/><circle cx="83.9" cy="39.3" r="0.7" opacity="0.6"/><circle cx="95.6" cy="115.9" r="1.1" opacity="0.6"/><circle cx="40.3" cy="44.7" r="0.4" opacity="0.5"/><circle cx="107.9" cy="119.5" r="0.4" opacity="0.8"/><circle cx="85.6" cy="43.1" r="0.5" opacity="0.4"/><circle cx="127.5" cy="53.1" r="1.0" opacity="0.2"/><circle cx="30.6" cy="101.4" r="1.1" opacity="0.7"/><circle cx="53.3" cy="126.2" r="1.0" opacity="0.6"/><circle cx="133.4" cy="79.9" r="1.0" opacity="0.6"/><circle cx="84.4" cy="117.1" r="1.1" opacity="0.7"/><circle cx="63.3" cy="24.8" r="0.4" opacity="0.5"/><circle cx="111.8" cy="57.6" r="0.6" opacity="0.2"/><circle cx="63.3" cy="21.2" r="1.0" opacity="1.0"/><circle cx="112.0" cy="36.4" r="0.4" opacity="0.6"/><circle cx="112.2" cy="102.1" r="0.9" opacity="0.4"/><circle cx="68.3" cy="42.8" r="0.9" opacity="1.0"/><circle cx="93.7" cy="136.3" r="0.6" opacity="0.3"/><circle cx="128.7" cy="116.1" r="0.5" opacity="1.0"/><circle cx="131.8" cy="76.1" r="0.5" opacity="0.8"/><circle cx="72.3" cy="36.2" r="0.4" opacity="0.7"/><circle cx="126.6" cy="100.4" r="1.1" opacity="0.3"/><circle cx="99.1" cy="39.8" r="0.6" opacity="0.9"/><circle cx="41.2" cy="115.6" r="0.9" opacity="0.8"/><circle cx="83.2" cy="16.0" r="0.4" opacity="0.6"/><circle cx="96.2" cy="130.8" r="0.9" opacity="0.6"/><circle cx="24.5" cy="74.8" r="0.9" opacity="0.9"/><circle cx="117.2" cy="80.4" r="0.4" opacity="0.3"/><circle cx="34.8" cy="50.8" r="0.8" opacity="0.4"/><circle cx="144.1" cy="71.8" r="0.8" opacity="0.5"/><circle cx="57.2" cy="140.5" r="0.7" opacity="0.6"/><circle cx="123.1" cy="78.4" r="1.1" opacity="0.7"/><circle cx="116.3" cy="76.0" r="0.5" opacity="0.4"/><circle cx="36.5" cy="32.0" r="0.4" opacity="0.5"/><circle cx="24.8" cy="63.3" r="0.5" opacity="0.3"/><circle cx="86.7" cy="33.0" r="0.4" opacity="0.9"/><circle cx="90.7" cy="35.8" r="0.9" opacity="0.7"/><circle cx="32.2" cy="94.7" r="0.8" opacity="0.6"/><circle cx="37.2" cy="37.6" r="0.6" opacity="0.3"/><circle cx="100.6" cy="49.5" r="1.0" opacity="0.6"/><circle cx="131.7" cy="89.1" r="0.8" opacity="0.2"/><circle cx="21.4" cy="53.7" r="0.5" opacity="0.2"/><circle cx="56.4" cy="21.0" r="1.0" opacity="0.6"/><circle cx="50.4" cy="129.1" r="1.1" opacity="1.0"/><circle cx="16.8" cy="78.9" r="0.6" opacity="0.3"/><circle cx="96.6" cy="142.4" r="0.8" opacity="0.3"/><circle cx="136.7" cy="53.3" r="0.9" opacity="0.3"/><circle cx="106.9" cy="121.0" r="0.9" opacity="1.0"/><circle cx="73.6" cy="33.9" r="1.0" opacity="0.5"/><circle cx="73.7" cy="118.6" r="0.9" opacity="0.4"/><circle cx="64.2" cy="45.9" r="0.4" opacity="0.8"/><circle cx="41.3" cy="45.6" r="0.6" opacity="0.5"/><circle cx="28.1" cy="82.4" r="0.5" opacity="0.5"/><circle cx="60.5" cy="25.4" r="0.9" opacity="0.2"/><circle cx="48.5" cy="106.0" r="0.4" opacity="0.7"/><circle cx="117.0" cy="72.2" r="1.1" opacity="0.8"/><circle cx="76.9" cy="20.5" r="1.1" opacity="0.5"/><circle cx="36.5" cy="114.6" r="0.6" opacity="0.8"/><circle cx="133.7" cy="91.5" r="1.1" opacity="0.5"/><circle cx="115.9" cy="42.1" r="0.4" opacity="0.2"/><circle cx="115.9" cy="83.1" r="0.4" opacity="0.4"/><circle cx="143.9" cy="86.0" r="0.8" opacity="0.5"/><circle cx="44.9" cy="55.7" r="0.4" opacity="0.8"/><circle cx="101.7" cy="23.3" r="0.9" opacity="0.8"/><circle cx="90.8" cy="29.1" r="1.1" opacity="0.9"/><circle cx="24.4" cy="50.9" r="0.5" opacity="0.4"/><circle cx="116.2" cy="103.3" r="0.6" opacity="0.4"/><circle cx="75.3" cy="123.0" r="0.5" opacity="0.7"/><circle cx="54.8" cy="107.1" r="0.4" opacity="0.8"/><circle cx="90.7" cy="140.9" r="0.5" opacity="0.6"/><circle cx="74.7" cy="25.2" r="0.5" opacity="0.4"/><circle cx="109.7" cy="23.4" r="0.6" opacity="0.6"/><circle cx="58.5" cy="127.8" r="0.9" opacity="0.9"/><circle cx="82.1" cy="120.6" r="1.1" opacity="0.2"/><circle cx="37.9" cy="112.1" r="1.0" opacity="0.7"/><circle cx="104.7" cy="138.1" r="0.5" opacity="0.6"/><circle cx="111.4" cy="121.6" r="0.9" opacity="0.9"/></g>
+<circle cx="80" cy="80" r="61" stroke="#ebc599" stroke-opacity=".42" fill="none" stroke-width=".65"/>
+<g class="orbit">
+ <circle cx="80" cy="80" r="74" fill="none" stroke="#9a9fc4" stroke-width=".8" stroke-dasharray="99 25 8 6 14 8 114 90 2 12 49 50"/>
+ <circle cx="80" cy="6" r="3" fill="#ffad62"/><circle cx="80" cy="154" r="2.2" fill="#90b8ea"/>
+</g>
+<use href="#star" x="43" y="43"/><use href="#star" x="121" y="103"/><use href="#star" x="93" y="28"/>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="#fff0d5" stroke-width="3">
+
+ <path d="M55 55V106 M55 92C55 73 80 87 85 67" stroke="#8ccaf5"/>
+ <path d="M55 92C55 73 80 87 85 67" stroke="#ffd187" stroke-dasharray="7 42" class="edge"/>
+ <g fill="#183160"><circle cx="55" cy="53" r="7"/><circle cx="55" cy="107" r="7"/></g>
+ <path d="m101 74 14 15" stroke="url(#gold)" stroke-width="6"/>
+ <circle cx="88" cy="60" r="19" fill="#142447" stroke="#ffd595"/>
+ <path d="m84 55-5 5 5 5m8-10 5 5-5 5" stroke-width="2.5"/>
+ <path d="M76 101h15m6 0h8m-29 9h21" stroke="#9eccff" stroke-width="2.5"/>
+</g>
+</svg>

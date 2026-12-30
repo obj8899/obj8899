@@ -1,74 +1,65 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,100:00c2ff&height=200&section=header&text=Ojass%20Bhatt&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%C2%B7%20SDE%20%C2%B7%20Mission%20Control&descAlignY=58&descSize=18" alt="header" />
-</p>
+<img src="./assets/after-hours.webp" width="100%" alt="Ojass Bhatt — AI/ML and software. A rooftop desk and telescope above Kanpur at dusk." />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=640&lines=AI%2FML+Engineer+in+the+making;Building+full-stack+AI+products;SDE+%7C+Problem+Solver;Secretary%2C+Vyomnauts+Club+%F0%9F%9B%B0%EF%B8%8F" alt="typing tagline" />
+  <a href="https://www.linkedin.com/in/ojass-bhatt-15a09a320/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/ojassbhatt/">LeetCode</a> &nbsp; · &nbsp;
+  <a href="https://github.com/obj8899/leecode-submissions">C++ practice</a>
 </p>
 
-## 🛰️ Mission Briefing
+I'm **Ojass**, a computer science student specialising in data science at **PSIT Kanpur**. Two questions drive my current projects. Can an AI interviewer back up its feedback with lines from my code? Can a small language model explain the difference between *guilt* and *remorse*?
 
-- 🎓 Third-year B.Tech CSE (Data Science) at **PSIT, Kanpur**
-- 🚀 Building full-stack AI products with Next.js, Gemini and Python
-- 🌌 Secretary of the **Vyomnauts Club**, the aerospace and space club at my college
-- 🎯 Open to **AI/ML Engineer** and **SDE** roles
+I'm open to **AI/ML and software engineering internships**.
 
-## 🧪 Mission Log
+## Selected projects
 
-| Mission | What it does | Stack | Links |
-|---|---|---|---|
-| **Shortlister** | AI candidate screening with a staged 4-step pipeline, embeddings + Gemini evaluation, explainability, and admin/bias/cost dashboards | <img src="https://skillicons.dev/icons?i=ts,nextjs,tailwind,supabase&perline=4" height="28" /> | [Repo](https://github.com/obj8899/shortlister) · [Live](https://shortlister-delta.vercel.app) |
-| **PlaylistPilot** | Turns a YouTube playlist into a structured learning roadmap using the YouTube API and Gemini, with a demo mode | <img src="https://skillicons.dev/icons?i=ts,nextjs,tailwind&perline=4" height="28" /> | [Repo](https://github.com/obj8899/playlistpilot) |
-| **CryoGuard AI** | Refrigerant leak prediction system: Python model code, a backend, and a Next.js frontend | <img src="https://skillicons.dev/icons?i=py,ts,nextjs&perline=4" height="28" /> | [Repo](https://github.com/obj8899/cryoguard-ai) · [Live](https://sample1-eight-plum.vercel.app) |
-| **PulsePoint** | Next.js product frontend with GenKit AI integration and Firebase | <img src="https://skillicons.dev/icons?i=ts,nextjs,firebase,tailwind&perline=4" height="28" /> | [Repo](https://github.com/obj8899/pulsepointfinal) · [Live](https://pulsepoint-alpha.vercel.app) |
-| **CarAnalyser** | Car purchase affordability analyzer with CSV parsing and interactive charts | <img src="https://skillicons.dev/icons?i=ts,nextjs,tailwind&perline=4" height="28" /> | [Repo](https://github.com/obj8899/caranalyser) · [Live](https://caranalyser.vercel.app) |
+<img align="right" width="14%" src="./assets/grillme.svg" alt="" />
 
-## 🧰 Tech Stack
+### [GrillMe](https://github.com/obj8899/GrillMe/tree/e4ac2ddfa3924fb160be9cdb42436a220b4ecfa2)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nextjs,tailwind,nodejs,supabase,firebase,git,github,vercel&perline=13" alt="tech stack" />
-</p>
+Practise explaining your own GitHub projects in a mock interview. GrillMe checks your answers against the code and asks follow-ups. In a [retrieval test on its own backend](https://github.com/obj8899/GrillMe/blob/e4ac2ddfa3924fb160be9cdb42436a220b4ecfa2/EXPERIMENT_LOG.md#L103-L121), it ranked the right file first for **8 of 8 queries**.
 
-**AI/ML:** Google Gemini API · GenKit · embeddings · Python model code
+`Python` `FastAPI` `ChromaDB` `LangGraph`
 
-## 📊 Telemetry
+<img align="right" width="14%" src="./assets/dostoevsky.svg" alt="" />
+
+### [Dostoevsky AI](https://github.com/obj8899/dostoevsky-ai)
+
+A local writing assistant for rewriting prose, exploring word choice and drafting inner monologues. I [rolled back a prompt change](https://github.com/obj8899/dostoevsky-ai/blob/main/evaluation/PHASE_8B_EVALUATION_INTEGRITY_RECONCILIATION.md) after both reviewers rated its vocabulary explanations lower in a blind test.
+
+`Qwen2.5 3B` `Ollama` `FastAPI` `React`
+
+<img align="right" width="14%" src="./assets/shortlister.svg" alt="" />
+
+### [Shortlister](https://github.com/obj8899/shortlister)
+
+A four-stage application review tool. Reviewers can inspect the reasoning behind a score, adjust how much each signal counts and [override the ranking](https://github.com/obj8899/shortlister/blob/main/app/api/stage4/route.ts). [Try the demo ↗](https://shortlister-delta.vercel.app/)
+
+`TypeScript` `Next.js` `Gemini` `Supabase`
+
+<details>
+<summary><b>More projects</b></summary>
+
+- [PlaylistPilot](https://github.com/obj8899/playlistpilot) turns a YouTube playlist and a daily time budget into a study plan.
+- [CryoGuard](https://github.com/obj8899/cryoguard-ai) estimates refrigerant leak risk with a random forest. [Demo ↗](https://sample1-eight-plum.vercel.app/)
+- [CarAnalyser](https://github.com/obj8899/caranalyser) explores how a car purchase fits a monthly budget. [Demo ↗](https://caranalyser.vercel.app/)
+- [PulsePoint](https://github.com/obj8899/pulsepointfinal) is a student collaboration project built with Next.js and Firebase.
+
+</details>
+
+## Beyond the keyboard
+
+As secretary of **Vyomnauts**, PSIT's aerospace club, I help organise solar observation and stargazing sessions. I also coordinate student clubs for **IGNITIA**, our college festival.
+
+<details>
+<summary><b>GitHub activity</b></summary>
 
 <p align="center">
-  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages" />
+  <img width="48%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub statistics" />
+  <img width="48%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Languages by commit count" />
 </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/obj8899/obj8899/output/github-snake-dark.svg" />
+  <img width="100%" alt="A snake tracing my GitHub contributions" src="https://raw.githubusercontent.com/obj8899/obj8899/output/github-snake.svg" />
+</picture>
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/ojassbhatt?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/obj8899/leecode-submissions">DSA practice log in C++ →</a>
-</p>
-
-## 🐍 Contribution Orbit
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/obj8899/obj8899/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/obj8899/obj8899/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/obj8899/obj8899/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
-## 🔭 Currently
-
-- Building: SIH prototypes and placement-ready AI projects
-- Learning: deeper ML and agentic AI systems
-- Practicing: DSA on LeetCode
-
-## 📡 Open Comms
-
-<p align="center">
-  <a href="https://linkedin.com/in/ojass-bhatt-15a09a320"><img src="https://img.shields.io/badge/LinkedIn-0b1d3a?style=for-the-badge&logo=linkedin&logoColor=00c2ff" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/ojassbhatt/"><img src="https://img.shields.io/badge/LeetCode-0b1d3a?style=for-the-badge&logo=leetcode&logoColor=ff7a1a" alt="LeetCode" /></a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,100:00c2ff&height=120&section=footer" alt="footer" />
-</p>
+</details>
